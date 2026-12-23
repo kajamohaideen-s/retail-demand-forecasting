@@ -2,7 +2,7 @@
 
 Predicts daily sales for each store and item so a retailer can plan inventory and avoid stockouts or overstock.
 
-**Live demo:** [add your Streamlit link]
+**Live demo:** [https://retail-demand-forecasting-f7fk6gmxsqkcrulwqdwtaq.streamlit.app/]
 
 ## Problem
 
